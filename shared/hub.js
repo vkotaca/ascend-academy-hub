@@ -202,7 +202,7 @@ var MODULES = [
       { icon: '\uD83D\uDDF3\uFE0F', text: 'Tyler Luu on Redistricting, Block Format fundamentals in a clean early-round speech' },
       { icon: '\uD83D\uDC6E', text: 'Anish Beeram on Police Training Standards, prereqs and integrated refutation' },
       { icon: '\u2696\uFE0F', text: 'Tyler Luu on Qualified Immunity, building offense in an early round' },
-      { icon: '\uD83C\uDFE5', text: 'Adrian Baek on Medicare for All, mid-round crystallization and the comparative' },
+      { icon: '\uD83C\uDFE5', text: 'Medicare for All, mid-round crystallization and the comparative' },
       { icon: '\uD83C\uDF0E', text: 'Aditya Chordiya on CARSI / Foreign Aid, turning the negation\u2019s strongest argument' },
       { icon: '\uD83C\uDFC6', text: 'Late round combined analysis, telling judges why the affirmation wins the debate' }
     ] },

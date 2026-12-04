@@ -222,7 +222,7 @@ If a user reports a completion that didn't register, check `hub_events` for thei
 **Critical, do not skip.** All shared CSS/JS in HTML is loaded with `?v=N`. Every change to a shared file must bump `N` everywhere it's referenced.
 
 Current versions (as of last edit):
-- `shared/hub.js` → `?v=37`
+- `shared/hub.js` → `?v=38`
 - `shared/hub.css` → `?v=32`
 - `shared/auth.js` → `?v=31` (verify)
 - `shared/auth.css` → `?v=31`
